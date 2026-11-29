@@ -79,7 +79,7 @@
             "id": 236092834,
             "language": "Go",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-22T09:04:05Z",
+            "last_commit": "2026-11-29T09:04:08Z",
             "open_issues": 81,
             "owner": "hashicorp",
             "repo": "nomad-autoscaler",
@@ -405,7 +405,7 @@
             "open_issues": 12,
             "owner": "perrymanuk",
             "repo": "hashi-homelab",
-            "stars": 364,
+            "stars": 363,
             "topics": []
           },
           "first_seen": "2026-08-28T18:35:51.187Z"
@@ -489,7 +489,7 @@
             "id": 406020472,
             "language": "Go",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-28T03:24:44Z",
+            "last_commit": "2026-11-29T09:03:30Z",
             "open_issues": 63,
             "owner": "hashicorp",
             "repo": "nomad-pack",
@@ -826,7 +826,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:25:00.266Z",
+    "last_updated": "2026-11-29T15:27:11.517Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome Nomad tools and shiny things.",
